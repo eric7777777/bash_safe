@@ -125,6 +125,7 @@ safe_vimdiff() {
   command vimdiff "$@"
 }
 alias vimdiff='safe_vimdiff'
+alias ll='ls -l'
 
 export HISTTIMEFORMAT="%F %T "
 shopt -s histappend 2>/dev/null
